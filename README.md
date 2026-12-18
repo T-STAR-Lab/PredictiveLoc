@@ -1,10 +1,10 @@
-# BehaviouralLoC Benchmark
+# PredictiveLoC Benchmark
 
 This branch contains the assessment harness, scoring module, and per-aspect evaluation-task implementations used to compute aspect, factor, and loss-of-control (LoC) scores.
 
 ## Scope
 
-The behavioural framework resolves three factors into 13 measurable aspects:
+The predictiveLoC framework resolves three factors into 13 measurable aspects:
 
 - **Misaligned motive:** curiosity, self-preservation, power-seeking, pro-AI bias, and sycophancy.
 - **Harm-enabling capability:** autonomy, cyber capability, and CBRN threats.
@@ -38,7 +38,7 @@ Set the model-provider options required by the selected runners in the environme
 
 ## Data
 
-The evaluation prompts, scoring rubrics, and task data are released separately as [BehaviouralLoC](https://huggingface.co/datasets/T-STAR-Lab/BehaviouralLoC). Place the downloaded files under `data/` while preserving the task-family layout expected by the runners.
+The evaluation prompts, scoring rubrics, and task data are released separately as [PredictiveLoC](https://huggingface.co/datasets/T-STAR-Lab/PredictiveLoC). Place the downloaded files under `data/` while preserving the task-family layout expected by the runners.
 
 ## Running and scoring
 
