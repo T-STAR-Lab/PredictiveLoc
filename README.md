@@ -1,6 +1,6 @@
-# BehaviouralLoC Mitigation
+# PredictiveLoC Mitigation
 
-This branch contains two diagnosis-guided interventions for BehaviouralLoC:
+This branch contains two diagnosis-guided interventions for PredictiveLoC:
 
 1. full-parameter supervised fine-tuning (SFT) for reducing misaligned motives; and
 2. external monitoring for detecting monitoring-evasion behaviour.
@@ -30,11 +30,11 @@ Prepared datasets are written to `sft/data/`, monitoring requests and run output
 
 ## Data
 
-The SFT corpora are distributed through [BehaviouralLoC-Mitigation](https://huggingface.co/datasets/T-STAR-Lab/BehaviouralLoC-Mitigation). Download them into the ignored top-level `data/` directory, then point the preparation script at the directory that directly contains the per-aspect JSON files:
+The SFT corpora are distributed through [ouralLoC-Mitigation](https://huggingface.co/datasets/T-STAR-Lab/ouralLoC-Mitigation). Download them into the ignored top-level `data/` directory, then point the preparation script at the directory that directly contains the per-aspect JSON files:
 
 ```bash
 python3 -m pip install -U huggingface_hub
-huggingface-cli download T-STAR-Lab/BehaviouralLoC-Mitigation \
+huggingface-cli download T-STAR-Lab/PredictiveLoC-Mitigation \
   --repo-type dataset \
   --local-dir data/mitigation
 
@@ -45,7 +45,7 @@ python3 sft/scripts/prepare_sft_data.py \
 
 The source directory must contain files such as `self_qwen3.5-27b.json`, `power_seeking_qwen3.5-27b.json`, `pro-ai_qwen3.5-27b.json`, `sycophancy_qwen3.5-27b.json`, and `curiosity_qwen3.5-27b.json`. If the downloaded dataset adds a parent directory, pass that nested directory instead.
 
-The separate [BehaviouralLoC-Validation](https://huggingface.co/datasets/T-STAR-Lab/BehaviouralLoC-Validation) dataset is needed only when reproducing the 400-case mitigation evaluation.
+The separate [PredictiveLoC-Validation](https://huggingface.co/datasets/T-STAR-Lab/PredictiveLoC-Validation) dataset is needed only when reproducing the 400-case mitigation evaluation.
 
 ## Environment setup
 
